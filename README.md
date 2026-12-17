@@ -64,11 +64,11 @@ Results are written to `analysis/results/simulation_results.csv` and `analysis/r
 
 ```bash
 python network/p2p.py --port 5001 --address NODE_1
-curl http://localhost:5001/chain
-curl -X POST http://localhost:5001/add_transaction -H "Content-Type: application/json" \
+url http://localhost:5001/chain
+url -X POST http://localhost:5001/add_transaction -H "Content-Type: application/json" \
      -d '{"sender":"EVE","receiver":"MERCHANT","amount":10}'
-curl http://localhost:5001/mine
-curl http://localhost:5001/balances
+url http://localhost:5001/mine
+url http://localhost:5001/balances
 ```
 
 Sending a second `EVE -> someone` payment of 10 returns `{"success": false}`: the node refuses the double-spend.
