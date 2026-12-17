@@ -1,0 +1,4 @@
+analysis/results/
+logs/
+/venv/
+__pycache__/
